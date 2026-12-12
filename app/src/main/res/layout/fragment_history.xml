@@ -75,12 +75,19 @@
         android:layout_height="@dimen/font_size_huge"
         android:layout_marginEnd="@dimen/font_size_small"
         android:layout_marginRight="@dimen/font_size_small"
-        android:layout_marginBottom="@dimen/font_size_small"
+        android:layout_marginBottom="@dimen/font_size_huge"
         android:alpha="0.8"
         android:contentDescription="@string/emptyString"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/historyTrashSpacer"
         app:layout_constraintEnd_toEndOf="parent"
         app:srcCompat="@drawable/ic_molkky_trash" />
 
+    <View
+        android:id="@+id/historyTrashSpacer"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/font_size_huge"
+        app:layout_constraintBottom_toBottomOf="@+id/historyGameRecord"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
